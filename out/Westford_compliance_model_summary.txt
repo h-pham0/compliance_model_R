@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Proposed Area A"
+ $ C6 : num 1681
+ $ C7 : num 600
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 1681
+ $ C12: int 0
+ $ C13: num 601
+ $ C18: chr "Proposed Area A"
+ $ C19: num 40
+ $ C20: num 37.6
+ $ C21: num 601
+ $ C22: num 16
+ $ C23: num 40
+ $ C24: num 1683311
+ $ C25: num 0
+ $ C26: int 0
+ $ C27: num 103930
+ $ C28: num 541431
+ $ C29: num 781537
+ $ C30: num 0
+ $ D5 : chr "Proposed Area B"
+ $ D6 : num 9151
+ $ D7 : num 3434
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 9151
+ $ D12: int 0
+ $ D13: num 3435
+ $ D18: chr "Proposed Area B"
+ $ D19: num 236
+ $ D20: num 183
+ $ D21: num 3435
+ $ D22: num 18.8
+ $ D23: num 229
+ $ D24: num 9167084
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 2327996
+ $ D28: num 3425755
+ $ D29: num 4256146
+ $ D30: num 0
+ $ E5 : chr "Proposed Area C"
+ $ E6 : num 866
+ $ E7 : num 304
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: num 866
+ $ E12: int 0
+ $ E13: num 304
+ $ E18: chr "Proposed Area C"
+ $ E19: num 20.3
+ $ E20: num 14.8
+ $ E21: num 304
+ $ E22: num 20.5
+ $ E23: num 20.3
+ $ E24: num 866119
+ $ E25: num 0
+ $ E26: int 0
+ $ E27: num 238326
+ $ E28: num 265138
+ $ E29: num 402127
+ $ E30: num 0
+ $ F5 : chr "Proposed Area D"
+ $ F6 : num 599
+ $ F7 : num 211
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: num 599
+ $ F12: int 0
+ $ F13: num 211
+ $ F18: chr "Proposed Area D"
+ $ F19: num 14.1
+ $ F20: num 12.6
+ $ F21: num 211
+ $ F22: num 16.8
+ $ F23: num 14.1
+ $ F24: num 6e+05
+ $ F25: num 0
+ $ F26: int 0
+ $ F27: num 63756
+ $ F28: num 183652
+ $ F29: num 278539
+ $ F30: num 0
+ $ G5 : chr "Proposed Area G"
+ $ G6 : num 1034
+ $ G7 : num 364
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: num 1034
+ $ G12: int 0
+ $ G13: num 364
+ $ G18: chr "Proposed Area G"
+ $ G19: num 24.3
+  [list output truncated]

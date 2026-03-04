@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Central Business (B5)"
+ $ C6 : int 0
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: int 0
+ $ C12: int 0
+ $ C13: num 0
+ $ C18: chr "Central Business (B5)"
+ $ C19: num 90.1
+ $ C20: num 88.5
+ $ C21: num 0
+ $ C22: num 0
+ $ C23: int 0
+ $ C24: int 0
+ $ C25: int 0
+ $ C26: int 0
+ $ C27: int 0
+ $ C28: int 0
+ $ C29: int 0
+ $ C30: int 0
+ $ D5 : chr NA
+ $ D6 : int 0
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: int 0
+ $ D12: int 0
+ $ D13: num 0
+ $ D18: chr NA
+ $ D19: num NA
+ $ D20: num NA
+ $ D21: num 0
+ $ D22: num 0
+ $ D23: int 0
+ $ D24: int 0
+ $ D25: int 0
+ $ D26: int 0
+ $ D27: int 0
+ $ D28: int 0
+ $ D29: int 0
+ $ D30: int 0
+ $ E5 : chr NA
+ $ E6 : int 0
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: int 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr NA
+ $ E19: num NA
+ $ E20: num NA
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: int 0
+ $ E24: int 0
+ $ E25: int 0
+ $ E26: int 0
+ $ E27: int 0
+ $ E28: int 0
+ $ E29: int 0
+ $ E30: int 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

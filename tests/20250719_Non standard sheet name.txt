@@ -1,0 +1,313 @@
+========================================
+SUMMARY OF SKIPPED SHEETS
+========================================
+
+File: Abington_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Acton_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses 
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Ayer_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info 
+
+File: Bellingham_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Braintree_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Chelsea_compliance_model.xlsx - 2 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+
+File: Danvers_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Dedham_compliance_model.xlsx - 2 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+
+File: Easton_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Fall River_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Grafton_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Harvard_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Haverhill_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Hingham_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Holliston_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Hull_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info 
+
+File: Kingston_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Lakeville_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses 
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Lowell_compliance_model.xlsx - 7 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  District 1 MFOH
+ -  District 2 MFOM Excl. HCID
+ -  District 3 MFON
+ -  Formula Matrix
+ -  Community Info
+
+File: Maynard_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Medfield_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix 
+ -  Community Info
+
+File: Medford_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix 
+ -  Community Info
+
+File: Newbury_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Newburyport_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Norfolk_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: North Andover_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Northborough_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses 
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Northbridge_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info 
+
+File: Norwood_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Pembroke_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses 
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Quincy_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Randolph_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info 
+
+File: Rochester_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Rockland_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Salem_compliance_model.xlsx - 5 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  B5
+ -  Formula Matrix
+ -  Community Info
+
+File: Sharon_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary 
+ -  Formula Matrix
+ -  Community Info
+
+File: Somerville_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Stoneham_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info 
+
+File: Stoughton_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix 
+ -  Community Info
+
+File: Sudbury_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Swampscott_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Taunton_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix 
+ -  Community Info
+
+File: Tyngsborough_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Wakefield_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Walpole_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses 
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Wayland_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Wellesley_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Westborough_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Westford_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Winchester_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+File: Worcester_compliance_model.xlsx - 4 sheet(s) skipped
+ -  Checklist Uses
+ -  Zoning Input Summary
+ -  Formula Matrix
+ -  Community Info
+
+Total skipped sheets across all files: 204
+========================================
+Processing complete.

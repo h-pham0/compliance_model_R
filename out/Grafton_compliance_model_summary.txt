@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "MCMOD 1 (NGTVOD-A)"
+ $ C6 : num 550
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : num 972
+ $ C10: int 0
+ $ C11: num 550
+ $ C12: int 0
+ $ C13: num 550
+ $ C18: chr "MCMOD 1 (NGTVOD-A)"
+ $ C19: num 8.93
+ $ C20: num 8.54
+ $ C21: num 550
+ $ C22: num 64.4
+ $ C23: num 8.93
+ $ C24: num 550222
+ $ C25: num 550
+ $ C26: int 0
+ $ C27: num 388829
+ $ C28: num 74389
+ $ C29: num 204368
+ $ C30: num 0
+ $ D5 : chr "MCMOD 3 (FSGOD-A)"
+ $ D6 : num 686
+ $ D7 : num 246
+ $ D8 : num NA
+ $ D9 : num 1072
+ $ D10: int 0
+ $ D11: num 686
+ $ D12: int 0
+ $ D13: num 246
+ $ D18: chr "MCMOD 3 (FSGOD-A)"
+ $ D19: num 9.85
+ $ D20: num 9.55
+ $ D21: num 246
+ $ D22: num 25.7
+ $ D23: num 9.85
+ $ D24: num 686253
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 12904
+ $ D28: num 85782
+ $ D29: num 205876
+ $ D30: num 0
+ $ E5 : chr "MCMOD 2 (VMU-SG)"
+ $ E6 : num 1759
+ $ E7 : num 514
+ $ E8 : num NA
+ $ E9 : num 8964
+ $ E10: int 0
+ $ E11: num 1759
+ $ E12: int 0
+ $ E13: num 389
+ $ E18: chr "MCMOD 2 (VMU-SG)"
+ $ E19: num 69.4
+ $ E20: num 51.7
+ $ E21: num 389
+ $ E22: num 7.52
+ $ E23: num 64.3
+ $ E24: num 1770181
+ $ E25: num 0
+ $ E26: int 60
+ $ E27: num 852894
+ $ E28: num 1071667
+ $ E29: num 821870
+ $ E30: num 0
+ $ F5 : chr "MCMOD 5 (VMU-GW)"
+ $ F6 : num 371
+ $ F7 : num 90.6
+ $ F8 : num NA
+ $ F9 : num 1053
+ $ F10: int 0
+ $ F11: num 371
+ $ F12: int 0
+ $ F13: num 81
+ $ F18: chr "MCMOD 5 (VMU-GW)"
+ $ F19: num 7.55
+ $ F20: num 3.97
+ $ F21: num 81
+ $ F22: num 20.4
+ $ F23: num 7.55
+ $ F24: num 371980
+ $ F25: num 0
+ $ F26: int 2
+ $ F27: num 303755
+ $ F28: num 38840
+ $ F29: num 172705
+ $ F30: num 0
+ $ G5 : chr "MCMOD 4 (NGTVOD-B)"
+ $ G6 : num 654
+ $ G7 : num 279
+ $ G8 : num NA
+ $ G9 : num 1168
+ $ G10: int 0
+ $ G11: num 654
+ $ G12: int 0
+ $ G13: num 279
+ $ G18: chr "MCMOD 4 (NGTVOD-B)"
+ $ G19: num 10.7
+  [list output truncated]

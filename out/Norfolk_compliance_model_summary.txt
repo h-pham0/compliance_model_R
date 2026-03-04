@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "B-1 Out (Station)"
+ $ C6 : num 1865
+ $ C7 : num 1048
+ $ C8 : num NA
+ $ C9 : num 4566
+ $ C10: int 0
+ $ C11: num 1865
+ $ C12: int 0
+ $ C13: num 810
+ $ C18: chr "B-1 Out (Station)"
+ $ C19: num 60.2
+ $ C20: num 57.2
+ $ C21: num 810
+ $ C22: num 14.2
+ $ C23: num 58.2
+ $ C24: num 1870718
+ $ C25: num 810
+ $ C26: int 3
+ $ C27: num 661942
+ $ C28: num 955272
+ $ C29: num 935359
+ $ C30: num 0
+ $ D5 : chr "Pondville"
+ $ D6 : num 836
+ $ D7 : num 365
+ $ D8 : num NA
+ $ D9 : num 1592
+ $ D10: int 0
+ $ D11: num 836
+ $ D12: int 0
+ $ D13: num 366
+ $ D18: chr "Pondville"
+ $ D19: num 20.6
+ $ D20: num 19.6
+ $ D21: num 366
+ $ D22: num 18.7
+ $ D23: num 20.3
+ $ D24: num 841546
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 46283
+ $ D28: num 183191
+ $ D29: num 420773
+ $ D30: num 0
+ $ E5 : chr NA
+ $ E6 : int 0
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: int 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr NA
+ $ E19: num NA
+ $ E20: num NA
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: int 0
+ $ E24: int 0
+ $ E25: int 0
+ $ E26: int 0
+ $ E27: int 0
+ $ E28: int 0
+ $ E29: int 0
+ $ E30: int 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "MOD1 [CBD]"
+ $ C6 : num 860
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : num 1657
+ $ C10: int 0
+ $ C11: num 860
+ $ C12: num 777
+ $ C13: num 762
+ $ C18: chr "MOD1 [CBD]"
+ $ C19: num 15.1
+ $ C20: num 14.8
+ $ C21: num 762
+ $ C22: num 51.3
+ $ C23: num 11.9
+ $ C24: num 871795
+ $ C25: num 762
+ $ C26: int 0
+ $ C27: num 19627
+ $ C28: num 123204
+ $ C29: num 178322
+ $ C30: num 0
+ $ D5 : chr "MOD2 [North Wedge Pond]"
+ $ D6 : num 43
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : num 208
+ $ D10: int 0
+ $ D11: num 43
+ $ D12: num 666
+ $ D13: num 43
+ $ D18: chr "MOD2 [North Wedge Pond]"
+ $ D19: num 8.96
+ $ D20: num 8.02
+ $ D21: num 43
+ $ D22: num 5.36
+ $ D23: num 7.65
+ $ D24: num 43318
+ $ D25: num 43
+ $ D26: int 0
+ $ D27: num 90637
+ $ D28: num 340473
+ $ D29: num 32179
+ $ D30: num 0
+ $ E5 : chr "MOD3 [GBD2]"
+ $ E6 : num 238
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : num 593
+ $ E10: int 0
+ $ E11: num 238
+ $ E12: num 494
+ $ E13: num 238
+ $ E18: chr "MOD3 [GBD2]"
+ $ E19: num 14.8
+ $ E20: num 14.8
+ $ E21: num 238
+ $ E22: num 16.1
+ $ E23: num 11.3
+ $ E24: num 265381
+ $ E25: num 184
+ $ E26: int 0
+ $ E27: num 89385
+ $ E28: num 385836
+ $ E29: num 72377
+ $ E30: num 0
+ $ F5 : chr "MOD4 [Parkview]"
+ $ F6 : num 353
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : num 911
+ $ F10: int 0
+ $ F11: num 353
+ $ F12: num 379
+ $ F13: num 353
+ $ F18: chr "MOD4 [Parkview]"
+ $ F19: num 8.98
+ $ F20: num 8.21
+ $ F21: num 353
+ $ F22: num 43
+ $ F23: num 8.71
+ $ F24: num 353194
+ $ F25: num 353
+ $ F26: int 0
+ $ F27: num 33578
+ $ F28: num 299225
+ $ F29: num 36122
+ $ F30: num 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

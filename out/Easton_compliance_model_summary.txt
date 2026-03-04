@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Eastman-Foundry"
+ $ C6 : num 62
+ $ C7 : num 330
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 62
+ $ C12: int 0
+ $ C13: num 29
+ $ C18: chr "Eastman-Foundry"
+ $ C19: num 22.2
+ $ C20: num 22.2
+ $ C21: num 29
+ $ C22: num 1.3
+ $ C23: num 22
+ $ C24: num 62992
+ $ C25: num 0
+ $ C26: int 0
+ $ C27: num 49.7
+ $ C28: num 286577
+ $ C29: num 38995
+ $ C30: num 0
+ $ D5 : chr "Belmont"
+ $ D6 : num 0
+ $ D7 : num 145
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 0
+ $ D12: int 0
+ $ D13: num 0
+ $ D18: chr "Belmont"
+ $ D19: num 9.71
+ $ D20: num 8.71
+ $ D21: num 0
+ $ D22: num 0
+ $ D23: num 9.69
+ $ D24: num 0
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 43488
+ $ D28: num 126601
+ $ D29: num 0
+ $ D30: num 0
+ $ E5 : chr "N. Washington"
+ $ E6 : num 0
+ $ E7 : num 497
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: num 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr "N. Washington"
+ $ E19: num 34.5
+ $ E20: num 30.4
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: num 33.1
+ $ E24: num 0
+ $ E25: num 0
+ $ E26: int 0
+ $ E27: num 174551
+ $ E28: num 432980
+ $ E29: num 0
+ $ E30: num 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

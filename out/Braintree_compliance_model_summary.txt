@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "MBTA 1 Red Line North"
+ $ C6 : num 2365
+ $ C7 : num 1468
+ $ C8 : num NA
+ $ C9 : num 5969
+ $ C10: num 1468
+ $ C11: num 1014
+ $ C12: int 0
+ $ C13: num 750
+ $ C18: chr "MBTA 1 Red Line North"
+ $ C19: num 48.9
+ $ C20: num 47.9
+ $ C21: num 750
+ $ C22: num 15.7
+ $ C23: num 48.9
+ $ C24: num 2367331
+ $ C25: num 750
+ $ C26: int 1
+ $ C27: num 45180
+ $ C28: num 639544
+ $ C29: num 887749
+ $ C30: num 1351
+ $ D5 : chr "MBTA 2 Red Line South"
+ $ D6 : num 6071
+ $ D7 : num 3811
+ $ D8 : num NA
+ $ D9 : num 15493
+ $ D10: num 3811
+ $ D11: num 3029
+ $ D12: int 0
+ $ D13: num 2248
+ $ D18: chr "MBTA 2 Red Line South"
+ $ D19: num 127
+ $ D20: num 104
+ $ D21: num 2248
+ $ D22: num 21.6
+ $ D23: num 127
+ $ D24: num 6081559
+ $ D25: num 1934
+ $ D26: int 4
+ $ D27: num 1e+06
+ $ D28: num 1721671
+ $ D29: num 2280584
+ $ D30: num 3042
+ $ E5 : chr "MBTA 3 Red Line Village"
+ $ E6 : num 469
+ $ E7 : num 330
+ $ E8 : num NA
+ $ E9 : num 1314
+ $ E10: num 330
+ $ E11: num 469
+ $ E12: int 0
+ $ E13: num 302
+ $ E18: chr "MBTA 3 Red Line Village"
+ $ E19: num 9.43
+ $ E20: num 9.43
+ $ E21: num 302
+ $ E22: num 32
+ $ E23: num 9.43
+ $ E24: num 481727
+ $ E25: num 219
+ $ E26: int 10
+ $ E27: num 0
+ $ E28: num 82156
+ $ E29: num 180648
+ $ E30: num 0
+ $ F5 : chr "MBTA 4 Greenbush BWLD"
+ $ F6 : num 1354
+ $ F7 : num 737
+ $ F8 : num NA
+ $ F9 : num 3211
+ $ F10: num 645
+ $ F11: num 1179
+ $ F12: int 0
+ $ F13: num 622
+ $ F18: chr "MBTA 4 Greenbush BWLD"
+ $ F19: num 18.4
+ $ F20: num 16.8
+ $ F21: num 622
+ $ F22: num 37
+ $ F23: num 18.4
+ $ F24: num 1368512
+ $ F25: num 622
+ $ F26: int 12
+ $ F27: num 236194
+ $ F28: num 171221
+ $ F29: num 334525
+ $ F30: num 175
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

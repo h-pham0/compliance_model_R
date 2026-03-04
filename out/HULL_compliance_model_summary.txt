@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr NA
+ $ C6 : int 0
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: int 0
+ $ C12: int 0
+ $ C13: num 0
+ $ C18: chr NA
+ $ C19: num NA
+ $ C20: num NA
+ $ C21: num 0
+ $ C22: num 0
+ $ C23: int 0
+ $ C24: int 0
+ $ C25: int 0
+ $ C26: int 0
+ $ C27: int 0
+ $ C28: int 0
+ $ C29: int 0
+ $ C30: int 0
+ $ D5 : chr "MF-B (district 2)"
+ $ D6 : num 498
+ $ D7 : num 161
+ $ D8 : num NA
+ $ D9 : num 1031
+ $ D10: num 206
+ $ D11: num 498
+ $ D12: int 0
+ $ D13: num 157
+ $ D18: chr "MF-B (district 2)"
+ $ D19: num 9.66
+ $ D20: num 8.97
+ $ D21: num 157
+ $ D22: num 17.5
+ $ D23: num 9.47
+ $ D24: num 5e+05
+ $ D25: num 0
+ $ D26: int 1
+ $ D27: num 36343
+ $ D28: num 118845
+ $ D29: num 185793
+ $ D30: num 0
+ $ E5 : chr "CR-C (district 1B)"
+ $ E6 : num 1161
+ $ E7 : num 440
+ $ E8 : num NA
+ $ E9 : num 1533
+ $ E10: num 426
+ $ E11: num 1161
+ $ E12: int 0
+ $ E13: num 417
+ $ E18: chr "CR-C (district 1B)"
+ $ E19: num 30.9
+ $ E20: num 27.2
+ $ E21: num 417
+ $ E22: num 15.4
+ $ E23: num 29.3
+ $ E24: num 1172520
+ $ E25: num 0
+ $ E26: int 5
+ $ E27: num 159380
+ $ E28: num 414958
+ $ E29: num 544384
+ $ E30: num 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr "CR-B (district 6B)"
+ $ G6 : num 411
+ $ G7 : num 241
+ $ G8 : num NA
+ $ G9 : num 700
+ $ G10: num 194
+ $ G11: num 411
+ $ G12: int 0
+ $ G13: num 168
+ $ G18: chr "CR-B (district 6B)"
+ $ G19: num 13.6
+  [list output truncated]

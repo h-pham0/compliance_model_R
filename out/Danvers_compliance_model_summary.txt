@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "DTC-C"
+ $ C6 : num 1237
+ $ C7 : num 376
+ $ C8 : num NA
+ $ C9 : num 4094
+ $ C10: int 0
+ $ C11: num 1237
+ $ C12: int 0
+ $ C13: num 298
+ $ C18: chr "DTC-C"
+ $ C19: num 30.2
+ $ C20: num 30.2
+ $ C21: num 298
+ $ C22: num 9.87
+ $ C23: num 23.5
+ $ C24: num 1285687
+ $ C25: num 0
+ $ C26: int 0
+ $ C27: num 19155
+ $ C28: num 219998
+ $ C29: num 482133
+ $ C30: num 0
+ $ D5 : chr "DTC-LW"
+ $ D6 : num 814
+ $ D7 : num 334
+ $ D8 : num NA
+ $ D9 : num 2724
+ $ D10: int 0
+ $ D11: num 814
+ $ D12: int 0
+ $ D13: num 274
+ $ D18: chr "DTC-LW"
+ $ D19: num 25.4
+ $ D20: num 25.4
+ $ D21: num 274
+ $ D22: num 10.8
+ $ D23: num 20.8
+ $ D24: num 852072
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 20504
+ $ D28: num 198019
+ $ D29: num 426036
+ $ D30: num 0
+ $ E5 : chr "HSMUC"
+ $ E6 : num 1178
+ $ E7 : num 811
+ $ E8 : num NA
+ $ E9 : num 4079
+ $ E10: int 0
+ $ E11: num 1178
+ $ E12: int 0
+ $ E13: num 778
+ $ E18: chr "HSMUC"
+ $ E19: num 36.2
+ $ E20: num 33.9
+ $ E21: num 778
+ $ E22: num 22.9
+ $ E23: num 31.2
+ $ E24: num 1208116
+ $ E25: num 0
+ $ E26: int 0
+ $ E27: num 140285
+ $ E28: num 352748
+ $ E29: num 604058
+ $ E30: num 0
+ $ F5 : chr "Maple St Redevelopment"
+ $ F6 : num 574
+ $ F7 : num 225
+ $ F8 : num NA
+ $ F9 : num 1958
+ $ F10: int 0
+ $ F11: num 574
+ $ F12: int 0
+ $ F13: num 197
+ $ F18: chr "Maple St Redevelopment"
+ $ F19: num 12.6
+ $ F20: num 12.6
+ $ F21: num 197
+ $ F22: num 15.6
+ $ F23: num 11.2
+ $ F24: num 589773
+ $ F25: num 0
+ $ F26: int 0
+ $ F27: num 28714
+ $ F28: num 120866
+ $ F29: num 221165
+ $ F30: num 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "R-5 (New Village Neigh Area)"
+ $ C6 : num 24578
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : num 72681
+ $ C10: num 1615
+ $ C11: num 24578
+ $ C12: int 0
+ $ C13: num 426
+ $ C18: chr "R-5 (New Village Neigh Area)"
+ $ C19: num 86.8
+ $ C20: num 64.6
+ $ C21: num 426
+ $ C22: num 6.59
+ $ C23: num 74.2
+ $ C24: num 24651306
+ $ C25: num 0
+ $ C26: int 2
+ $ C27: num 1273851
+ $ C28: num 1919907
+ $ C29: num 1017355
+ $ C30: num 0
+ $ D5 : chr "R-5 (Rockdale Neigh Area)"
+ $ D6 : num 7437
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : num 13362
+ $ D10: num 297
+ $ D11: num 7437
+ $ D12: int 0
+ $ D13: num 221
+ $ D18: chr "R-5 (Rockdale Neigh Area)"
+ $ D19: num 17
+ $ D20: num 17
+ $ D21: num 221
+ $ D22: num 13
+ $ D23: num 13.6
+ $ D24: num 7461934
+ $ D25: num 0
+ $ D26: int 1
+ $ D27: num 0
+ $ D28: num 118772
+ $ D29: num 307953
+ $ D30: num 0
+ $ E5 : chr NA
+ $ E6 : int 0
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: int 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr NA
+ $ E19: num NA
+ $ E20: num NA
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: int 0
+ $ E24: int 0
+ $ E25: int 0
+ $ E26: int 0
+ $ E27: int 0
+ $ E28: int 0
+ $ E29: int 0
+ $ E30: int 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

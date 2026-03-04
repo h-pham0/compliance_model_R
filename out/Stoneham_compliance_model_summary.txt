@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Fallon Road Mixed Use District"
+ $ C6 : num 1557
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 1557
+ $ C12: int 0
+ $ C13: num 1557
+ $ C18: chr "Fallon Road Mixed Use District"
+ $ C19: num 33.3
+ $ C20: num 20.8
+ $ C21: num 1557
+ $ C22: num 74.9
+ $ C23: num 33.3
+ $ C24: num 1558453
+ $ C25: num 0
+ $ C26: int 7
+ $ C27: num 547291
+ $ C28: num 551774
+ $ C29: num 482378
+ $ C30: num 0
+ $ D5 : chr "North Main Mixed Use Residential Overlay District"
+ $ D6 : num 281
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 281
+ $ D12: int 0
+ $ D13: num 281
+ $ D18: chr "North Main Mixed Use Residential Overlay District"
+ $ D19: num 6
+ $ D20: num 6
+ $ D21: num 281
+ $ D22: num 46.9
+ $ D23: num 6
+ $ D24: num 283875
+ $ D25: num 0
+ $ D26: int 1
+ $ D27: num 0.508
+ $ D28: num 52232
+ $ D29: num 131799
+ $ D30: num 0
+ $ E5 : chr NA
+ $ E6 : int 0
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: int 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr NA
+ $ E19: num NA
+ $ E20: num NA
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: int 0
+ $ E24: int 0
+ $ E25: int 0
+ $ E26: int 0
+ $ E27: int 0
+ $ E28: int 0
+ $ E29: int 0
+ $ E30: int 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

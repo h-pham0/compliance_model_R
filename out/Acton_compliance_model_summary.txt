@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "MBTA District 1"
+ $ C6 : num 2087
+ $ C7 : num 818
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 2087
+ $ C12: int 0
+ $ C13: num 656
+ $ C18: chr "MBTA District 1"
+ $ C19: num 88.7
+ $ C20: num 69.2
+ $ C21: num 656
+ $ C22: num 9.48
+ $ C23: num 81.8
+ $ C24: num 2134647
+ $ C25: num 418
+ $ C26: int 0
+ $ C27: num 1053887
+ $ C28: num 1426839
+ $ C29: num 1280788
+ $ C30: num 0
+ $ D5 : chr "MBTA District 2A"
+ $ D6 : num 1155
+ $ D7 : num 702
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 1155
+ $ D12: int 0
+ $ D13: num 702
+ $ D18: chr "MBTA District 2A"
+ $ D19: num 28.1
+ $ D20: num 21.2
+ $ D21: num 702
+ $ D22: num 33.1
+ $ D23: num 28.1
+ $ D24: num 1155268
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 298793
+ $ D28: num 489002
+ $ D29: num 476777
+ $ D30: num 0
+ $ E5 : chr "MBTA District 2B"
+ $ E6 : num 437
+ $ E7 : num 297
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: num 437
+ $ E12: int 0
+ $ E13: num 292
+ $ E18: chr "MBTA District 2B"
+ $ E19: num 11.9
+ $ E20: num 6.56
+ $ E21: num 292
+ $ E22: num 44.5
+ $ E23: num 11.9
+ $ E24: num 437224
+ $ E25: num 0
+ $ E26: int 1
+ $ E27: num 231873
+ $ E28: num 234338
+ $ E29: num 180442
+ $ E30: num 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

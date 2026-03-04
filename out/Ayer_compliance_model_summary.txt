@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Downtown Park Street Form-Based Code - T.6"
+ $ C6 : num 349
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : num 936
+ $ C10: int 0
+ $ C11: num 349
+ $ C12: int 0
+ $ C13: num 349
+ $ C18: chr "Downtown Park Street Form-Based Code - T.6"
+ $ C19: num 9.76
+ $ C20: num 9.76
+ $ C21: num 349
+ $ C22: num 35.8
+ $ C23: num 7.96
+ $ C24: num 359607
+ $ C25: num 349
+ $ C26: int 0
+ $ C27: num 74408
+ $ C28: num 128852
+ $ C29: num 98075
+ $ C30: num 0
+ $ D5 : chr "Downtown Park Street Form-Based Code - T.5"
+ $ D6 : num 256
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : num 1118
+ $ D10: int 0
+ $ D11: num 256
+ $ D12: int 0
+ $ D13: num 256
+ $ D18: chr "Downtown Park Street Form-Based Code - T.5"
+ $ D19: num 18.3
+ $ D20: num 18.3
+ $ D21: num 256
+ $ D22: num 14
+ $ D23: num 14.3
+ $ D24: num 292038
+ $ D25: num 256
+ $ D26: int 0
+ $ D27: num 99384
+ $ D28: num 203684
+ $ D29: num 271178
+ $ D30: num 0
+ $ E5 : chr "Downtown Park Street Form-Based Code - T.5.1"
+ $ E6 : num 91
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : num 360
+ $ E10: int 0
+ $ E11: num 91
+ $ E12: int 0
+ $ E13: num 91
+ $ E18: chr "Downtown Park Street Form-Based Code - T.5.1"
+ $ E19: num 5.3
+ $ E20: num 5.3
+ $ E21: num 91
+ $ E22: num 17.2
+ $ E23: num 4.72
+ $ E24: num 95873
+ $ E25: num 91
+ $ E26: int 0
+ $ E27: num 85848
+ $ E28: num 109806
+ $ E29: num 57524
+ $ E30: num 0
+ $ F5 : chr "West Ayer Village Form-Based Code - T.5"
+ $ F6 : num 342
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : num 786
+ $ F10: int 0
+ $ F11: num 342
+ $ F12: int 0
+ $ F13: num 342
+ $ F18: chr "West Ayer Village Form-Based Code - T.5"
+ $ F19: num 11
+ $ F20: num 9.5
+ $ F21: num 342
+ $ F22: num 36
+ $ F23: num 10
+ $ F24: num 349909
+ $ F25: num 0
+ $ F26: int 0
+ $ F27: num 63960
+ $ F28: num 103364
+ $ F29: num 216610
+ $ F30: num 0
+ $ G5 : chr "West Ayer Village Form-Based Code - T.5.1"
+ $ G6 : num 856
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : num 1871
+ $ G10: int 0
+ $ G11: num 856
+ $ G12: int 0
+ $ G13: num 856
+ $ G18: chr "West Ayer Village Form-Based Code - T.5.1"
+ $ G19: num 25.7
+  [list output truncated]

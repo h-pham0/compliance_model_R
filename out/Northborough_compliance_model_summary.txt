@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "HB SOUTHWEST DISTRICT"
+ $ C6 : num 2122
+ $ C7 : num 696
+ $ C8 : num NA
+ $ C9 : num 6066
+ $ C10: int 0
+ $ C11: num 2122
+ $ C12: int 0
+ $ C13: num 696
+ $ C18: chr "HB SOUTHWEST DISTRICT"
+ $ C19: num 46.4
+ $ C20: num 42.7
+ $ C21: num 696
+ $ C22: num 16.3
+ $ C23: num 46.4
+ $ C24: num 2123187
+ $ C25: num 0
+ $ C26: int 0
+ $ C27: num 153730
+ $ C28: num 808833
+ $ C29: num 788612
+ $ C30: num 0
+ $ D5 : chr "HB DISTRICT"
+ $ D6 : num 114
+ $ D7 : num 37.6
+ $ D8 : num NA
+ $ D9 : num 327
+ $ D10: int 0
+ $ D11: num 114
+ $ D12: int 0
+ $ D13: num 38
+ $ D18: chr "HB DISTRICT"
+ $ D19: num 2.68
+ $ D20: num 2.51
+ $ D21: num 38
+ $ D22: num 15.1
+ $ D23: num 2.5
+ $ D24: num 114546
+ $ D25: num 0
+ $ D26: int 0
+ $ D27: num 7762
+ $ D28: num 43636
+ $ D29: num 42546
+ $ D30: num 0
+ $ E5 : chr "DN DISTRICT"
+ $ E6 : num 376
+ $ E7 : num 120
+ $ E8 : num NA
+ $ E9 : num 420
+ $ E10: int 0
+ $ E11: num 376
+ $ E12: int 0
+ $ E13: num 121
+ $ E18: chr "DN DISTRICT"
+ $ E19: num 8.03
+ $ E20: num 7.2
+ $ E21: num 121
+ $ E22: num 16.8
+ $ E23: num 8.03
+ $ E24: num 378412
+ $ E25: num 0
+ $ E26: int 0
+ $ E27: num 36128
+ $ E28: num 79415
+ $ E29: num 175691
+ $ E30: num 0
+ $ F5 : chr "MSR DISTRICT"
+ $ F6 : num 100
+ $ F7 : num 30.7
+ $ F8 : num NA
+ $ F9 : num 107
+ $ F10: int 0
+ $ F11: num 100
+ $ F12: int 0
+ $ F13: num 31
+ $ F18: chr "MSR DISTRICT"
+ $ F19: num 2.05
+ $ F20: num 2.05
+ $ F21: num 31
+ $ F22: num 15.1
+ $ F23: num 2.05
+ $ F24: num 1e+05
+ $ F25: num 0
+ $ F26: int 0
+ $ F27: num 89295
+ $ F28: num 17858
+ $ F29: num 46431
+ $ F30: num 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

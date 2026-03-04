@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Winsdor Gardens Subdistrict"
+ $ C6 : num 2098
+ $ C7 : int 0
+ $ C8 : num NA
+ $ C9 : num 5245
+ $ C10: int 0
+ $ C11: num 2098
+ $ C12: int 0
+ $ C13: num 2098
+ $ C18: chr "Winsdor Gardens Subdistrict"
+ $ C19: num 50
+ $ C20: num 49.5
+ $ C21: num 2098
+ $ C22: num 42.4
+ $ C23: num 50.2
+ $ C24: num 2098081
+ $ C25: num 2098
+ $ C26: int 0
+ $ C27: num 3028
+ $ C28: num 437100
+ $ C29: num 1049040
+ $ C30: num 0
+ $ D5 : chr "Norwood Central Subdistrict"
+ $ D6 : num 1269
+ $ D7 : int 0
+ $ D8 : num NA
+ $ D9 : num 3631
+ $ D10: int 0
+ $ D11: num 1269
+ $ D12: int 0
+ $ D13: num 1269
+ $ D18: chr "Norwood Central Subdistrict"
+ $ D19: num 35
+ $ D20: num 28.2
+ $ D21: num 1269
+ $ D22: num 45
+ $ D23: num 34.7
+ $ D24: num 1275932
+ $ D25: num 1269
+ $ D26: int 6
+ $ D27: num 293565
+ $ D28: num 537456
+ $ D29: num 519824
+ $ D30: num 0
+ $ E5 : chr NA
+ $ E6 : int 0
+ $ E7 : int 0
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: int 0
+ $ E12: int 0
+ $ E13: num 0
+ $ E18: chr NA
+ $ E19: num NA
+ $ E20: num NA
+ $ E21: num 0
+ $ E22: num 0
+ $ E23: int 0
+ $ E24: int 0
+ $ E25: int 0
+ $ E26: int 0
+ $ E27: int 0
+ $ E28: int 0
+ $ E29: int 0
+ $ E30: int 0
+ $ F5 : chr "Norwood Depot Subdistrict"
+ $ F6 : num 370
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : num 872
+ $ F10: int 0
+ $ F11: num 370
+ $ F12: int 0
+ $ F13: num 370
+ $ F18: chr "Norwood Depot Subdistrict"
+ $ F19: num 6
+ $ F20: num 5.7
+ $ F21: num 370
+ $ F22: num 64.9
+ $ F23: num 6.26
+ $ F24: num 372876
+ $ F25: num 370
+ $ F26: int 0
+ $ F27: num 13579
+ $ F28: num 65358
+ $ F29: num 113934
+ $ F30: num 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

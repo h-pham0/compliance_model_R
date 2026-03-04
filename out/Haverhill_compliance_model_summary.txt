@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Downtown Smart Growth Overlay (DSGOD)"
+ $ C6 : num 8500
+ $ C7 : num 9497
+ $ C8 : num NA
+ $ C9 : num 15043
+ $ C10: int 0
+ $ C11: num 8500
+ $ C12: int 0
+ $ C13: num 6815
+ $ C18: chr "Downtown Smart Growth Overlay (DSGOD)"
+ $ C19: num 43.2
+ $ C20: num 39.4
+ $ C21: num 6815
+ $ C22: num 173
+ $ C23: num 43.2
+ $ C24: num 8555386
+ $ C25: num 6815
+ $ C26: int 0
+ $ C27: num 585690
+ $ C28: num 810983
+ $ C29: num 0
+ $ C30: num 0
+ $ D5 : chr "Merrimack Street Gateway Renaissance (MSGROD)"
+ $ D6 : num 106
+ $ D7 : num 1286
+ $ D8 : num NA
+ $ D9 : num 2547
+ $ D10: int 0
+ $ D11: num 106
+ $ D12: num 1019
+ $ D13: num 100
+ $ D18: chr "Merrimack Street Gateway Renaissance (MSGROD)"
+ $ D19: num 5.85
+ $ D20: num 0.29
+ $ D21: num 100
+ $ D22: num 345
+ $ D23: num 5.85
+ $ D24: num 115561
+ $ D25: num 100
+ $ D26: int 0
+ $ D27: num 243139
+ $ D28: num 243139
+ $ D29: num 0
+ $ D30: num 0
+ $ E5 : chr "Waterfront C (WD-C)"
+ $ E6 : num 2014
+ $ E7 : num 871
+ $ E8 : num NA
+ $ E9 : num 2529
+ $ E10: int 0
+ $ E11: num 2014
+ $ E12: int 0
+ $ E13: num 870
+ $ E18: chr "Waterfront C (WD-C)"
+ $ E19: num 7.26
+ $ E20: num 7.26
+ $ E21: num 870
+ $ E22: num 120
+ $ E23: num 7.26
+ $ E24: num 2023305
+ $ E25: num 870
+ $ E26: int 0
+ $ E27: num 158305
+ $ E28: num 63227
+ $ E29: num 0
+ $ E30: num 0
+ $ F5 : chr "Waterfront E (WD-E)"
+ $ F6 : num 5004
+ $ F7 : num 2488
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: num 5004
+ $ F12: num 8128
+ $ F13: num 2260
+ $ F18: chr "Waterfront E (WD-E)"
+ $ F19: num 62.2
+ $ F20: num 37.9
+ $ F21: num 2260
+ $ F22: num 59.6
+ $ F23: num 62.2
+ $ F24: num 5005230
+ $ F25: num 0
+ $ F26: int 0
+ $ F27: num 1186199
+ $ F28: num 1192670
+ $ F29: num 682531
+ $ F30: num 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Essex St Overlay"
+ $ C6 : num 230
+ $ C7 : num 303
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 230
+ $ C12: int 0
+ $ C13: num 196
+ $ C18: chr "Essex St Overlay"
+ $ C19: num 8.65
+ $ C20: num 8.65
+ $ C21: num 196
+ $ C22: num 22.6
+ $ C23: num 8.65
+ $ C24: num 232502
+ $ C25: num 196
+ $ C26: int 6
+ $ C27: num 120471
+ $ C28: num 171773
+ $ C29: num 116251
+ $ C30: num 0
+ $ D5 : chr "Vinnin Square Overlay 1"
+ $ D6 : num 590
+ $ D7 : num 445
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 590
+ $ D12: int 0
+ $ D13: num 424
+ $ D18: chr "Vinnin Square Overlay 1"
+ $ D19: num 17.8
+ $ D20: num 17.8
+ $ D21: num 424
+ $ D22: num 23.8
+ $ D23: num 17.8
+ $ D24: num 590983
+ $ D25: num 0
+ $ D26: int 1
+ $ D27: num 38037
+ $ D28: num 184901
+ $ D29: num 354590
+ $ D30: num 0
+ $ E5 : chr "Vinnin Square Overlay 2"
+ $ E6 : num 1470
+ $ E7 : num 537
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: num 1470
+ $ E12: int 0
+ $ E13: num 528
+ $ E18: chr "Vinnin Square Overlay 2"
+ $ E19: num 21.5
+ $ E20: num 21.4
+ $ E21: num 528
+ $ E22: num 24.6
+ $ E23: num 21.5
+ $ E24: num 1471547
+ $ E25: num 0
+ $ E26: int 1
+ $ E27: num 16102
+ $ E28: num 199255
+ $ E29: num 441464
+ $ E30: num 0
+ $ F5 : chr NA
+ $ F6 : int 0
+ $ F7 : int 0
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: int 0
+ $ F12: int 0
+ $ F13: num 0
+ $ F18: chr NA
+ $ F19: num NA
+ $ F20: num NA
+ $ F21: num 0
+ $ F22: num 0
+ $ F23: int 0
+ $ F24: int 0
+ $ F25: int 0
+ $ F26: int 0
+ $ F27: int 0
+ $ F28: int 0
+ $ F29: int 0
+ $ F30: int 0
+ $ G5 : chr NA
+ $ G6 : int 0
+ $ G7 : int 0
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: int 0
+ $ G12: int 0
+ $ G13: num 0
+ $ G18: chr NA
+ $ G19: num NA
+  [list output truncated]

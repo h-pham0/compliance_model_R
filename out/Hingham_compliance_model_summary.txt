@@ -1,0 +1,101 @@
+List of 130
+ $ C5 : chr "Overlay Subdistrict 1 (319 Lincoln St & Hewitts Landing)"
+ $ C6 : num 1427
+ $ C7 : num 1195
+ $ C8 : num NA
+ $ C9 : int 0
+ $ C10: int 0
+ $ C11: num 1427
+ $ C12: num 1177
+ $ C13: num 1060
+ $ C18: chr "Overlay Subdistrict 1 (319 Lincoln St & Hewitts Landing)"
+ $ C19: num 28.5
+ $ C20: num 24.5
+ $ C21: num 1060
+ $ C22: num 43.2
+ $ C23: num 28.5
+ $ C24: num 1428364
+ $ C25: num 1060
+ $ C26: int 1
+ $ C27: num 171178
+ $ C28: num 346597
+ $ C29: num 535637
+ $ C30: num 0
+ $ D5 : chr "Overlay Subdistrict 2 (111 Fitzroy Dr) Avalon Multifamily"
+ $ D6 : num 110
+ $ D7 : num 75.6
+ $ D8 : num NA
+ $ D9 : int 0
+ $ D10: int 0
+ $ D11: num 110
+ $ D12: num 112
+ $ D13: num 66
+ $ D18: chr "Overlay Subdistrict 2 (111 Fitzroy Dr) Avalon Multifamily"
+ $ D19: num 3.02
+ $ D20: num 2.64
+ $ D21: num 66
+ $ D22: num 25
+ $ D23: num 3.02
+ $ D24: num 110357
+ $ D25: num 66
+ $ D26: int 1
+ $ D27: num 16727
+ $ D28: num 39718
+ $ D29: num 55178
+ $ D30: num 0
+ $ E5 : chr "Overlay Subdistrict 3 (300 Beal Street) The Cove"
+ $ E6 : num 347
+ $ E7 : num 180
+ $ E8 : num NA
+ $ E9 : int 0
+ $ E10: int 0
+ $ E11: num 347
+ $ E12: num 370
+ $ E13: num 180
+ $ E18: chr "Overlay Subdistrict 3 (300 Beal Street) The Cove"
+ $ E19: num 9.98
+ $ E20: num 9.98
+ $ E21: num 180
+ $ E22: num 18
+ $ E23: num 9.98
+ $ E24: num 347859
+ $ E25: num 180
+ $ E26: int 0
+ $ E27: num 196
+ $ E28: num 86965
+ $ E29: num 208715
+ $ E30: num 0
+ $ F5 : chr "Overlay Subdistrict 4 (152 Shipyard Drive) Avalon Townhomes"
+ $ F6 : num 273
+ $ F7 : num 141
+ $ F8 : num NA
+ $ F9 : int 0
+ $ F10: int 0
+ $ F11: num 273
+ $ F12: num 349
+ $ F13: num 118
+ $ F18: chr "Overlay Subdistrict 4 (152 Shipyard Drive) Avalon Townhomes"
+ $ F19: num 9.43
+ $ F20: num 7.85
+ $ F21: num 118
+ $ F22: num 15
+ $ F23: num 9.43
+ $ F24: num 273582
+ $ F25: num 118
+ $ F26: int 1
+ $ F27: num 68808
+ $ F28: num 137203
+ $ F29: num 164149
+ $ F30: num 0
+ $ G5 : chr "Overlay Subdistrict 5 (French Street) Spirito"
+ $ G6 : num 299
+ $ G7 : num 68.8
+ $ G8 : num NA
+ $ G9 : int 0
+ $ G10: int 0
+ $ G11: num 299
+ $ G12: num 131
+ $ G13: num 69
+ $ G18: chr "Overlay Subdistrict 5 (French Street) Spirito"
+ $ G19: num 8.6
+  [list output truncated]
